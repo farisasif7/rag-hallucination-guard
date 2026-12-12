@@ -1,0 +1,17 @@
+.claude/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/*.pdf
+*.docx#
+
+# course-submission drafts, not part of the code project
+/Project_Proposal_RAG_Hallucination*.docx
+/Submissions/
+
+# intermediate/debug run artifacts
+results/*.log
+results/*.partial.jsonl
+
+# paper build scratch
+paper/unpacked/

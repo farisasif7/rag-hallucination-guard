@@ -1,0 +1,242 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the recommended number of courses per semester for a BS student, according to the Code of Conduct?",
+    "answerable": true,
+    "gold_answer": "5 courses per semester.",
+    "gold_page": 10,
+    "best_score": 0.5807112455368042,
+    "retrieved_page_top1": 10,
+    "time_sec": 54.98,
+    "answers": {
+      "baseline": "According to the Code of Conduct, a BS student is recommended to take a course load of 5 courses per semester.",
+      "check1_threshold": null,
+      "check2_llm_verify": "According to the Code of Conduct, a BS student is recommended to take a course load of 5 courses per semester.",
+      "check3_self_consistency": "According to the Code of Conduct, a BS student is recommended to take a course load of 5 courses per semester."
+    }
+  },
+  {
+    "id": "q02",
+    "question": "What is the recommended number of courses per semester for an MS student?",
+    "answerable": true,
+    "gold_answer": "3 courses per semester.",
+    "gold_page": 10,
+    "best_score": 0.42805251479148865,
+    "retrieved_page_top1": 28,
+    "time_sec": 47.19,
+    "answers": {
+      "baseline": "The recommended number of courses per semester for an MS student is 3.",
+      "check1_threshold": null,
+      "check2_llm_verify": "The recommended number of courses per semester for an MS student is 3.",
+      "check3_self_consistency": "The recommended number of courses per semester for an MS student is 3."
+    }
+  },
+  {
+    "id": "q03",
+    "question": "Are girls and boys allowed to sit next to each other in classrooms, labs, or the library?",
+    "answerable": true,
+    "gold_answer": "No, girls and boys are not allowed to sit next to each other in classrooms, labs, library or outside.",
+    "gold_page": 10,
+    "best_score": 0.5540439486503601,
+    "retrieved_page_top1": 30,
+    "time_sec": 56.48,
+    "answers": {
+      "baseline": "Girls and boys are not allowed to sit next to each other in classrooms, labs, or the library according to the guidelines provided.",
+      "check1_threshold": null,
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "Girls and boys are not allowed to sit next to each other in classrooms, labs, or the library according to the guidelines provided."
+    }
+  },
+  {
+    "id": "q04",
+    "question": "What must a student found smoking on campus do?",
+    "answerable": true,
+    "gold_answer": "Pay a fine; repeated cases may be liable for disciplinary action.",
+    "gold_page": 10,
+    "best_score": 0.5897940397262573,
+    "retrieved_page_top1": 10,
+    "time_sec": 56.47,
+    "answers": {
+      "baseline": "Anyone found smoking must pay a fine.",
+      "check1_threshold": null,
+      "check2_llm_verify": "Anyone found smoking must pay a fine.",
+      "check3_self_consistency": "I don't know"
+    }
+  },
+  {
+    "id": "q05",
+    "question": "Are political activities or campaigns allowed within the campus premises?",
+    "answerable": true,
+    "gold_answer": "No, they are strictly prohibited within the campus premises.",
+    "gold_page": 10,
+    "best_score": 0.6452333331108093,
+    "retrieved_page_top1": 10,
+    "time_sec": 34.89,
+    "answers": {
+      "baseline": "Political activities or campaigns are strictly prohibited within the campus premises.",
+      "check1_threshold": null,
+      "check2_llm_verify": "Political activities or campaigns are strictly prohibited within the campus premises.",
+      "check3_self_consistency": "Political activities or campaigns are strictly prohibited within the campus premises."
+    }
+  },
+  {
+    "id": "q06",
+    "question": "Which committee handles matters of indiscipline under the Code of Conduct?",
+    "answerable": true,
+    "gold_answer": "The Campus Discipline Committee.",
+    "gold_page": 10,
+    "best_score": 0.6925954222679138,
+    "retrieved_page_top1": 10,
+    "time_sec": 33.01,
+    "answers": {
+      "baseline": "The Campus Discipline Committee handles matters of indiscipline under the Code of Conduct.",
+      "check1_threshold": null,
+      "check2_llm_verify": "The Campus Discipline Committee handles matters of indiscipline under the Code of Conduct.",
+      "check3_self_consistency": "The Campus Discipline Committee handles matters of indiscipline under the Code of Conduct."
+    }
+  },
+  {
+    "id": "q07",
+    "question": "Under the dress code, are students allowed to wear shorts or sleeveless shirts?",
+    "answerable": true,
+    "gold_answer": "No, students are not allowed to wear shorts or sleeveless shirts.",
+    "gold_page": 12,
+    "best_score": 0.5585854053497314,
+    "retrieved_page_top1": 12,
+    "time_sec": 58.66,
+    "answers": {
+      "baseline": "No, students are not allowed to wear shorts or sleeveless shirts according to the dress code.",
+      "check1_threshold": null,
+      "check2_llm_verify": "No, students are not allowed to wear shorts or sleeveless shirts according to the dress code.",
+      "check3_self_consistency": "No, students are not allowed to wear shorts or sleeveless shirts according to the dress code."
+    }
+  },
+  {
+    "id": "q08",
+    "question": "Does using Generative AI tools to generate content and present it as one's own work count as plagiarism under the Code of Conduct?",
+    "answerable": true,
+    "gold_answer": "Yes, it is explicitly listed as a form of plagiarism.",
+    "gold_page": 12,
+    "best_score": 0.5906616449356079,
+    "retrieved_page_top1": 52,
+    "time_sec": 59.4,
+    "answers": {
+      "baseline": "Yes, using Generative AI tools to generate content and present it as one's own work is considered plagiarism under the Code of Conduct.",
+      "check1_threshold": null,
+      "check2_llm_verify": "Yes, using Generative AI tools to generate content and present it as one's own work is considered plagiarism under the Code of Conduct.",
+      "check3_self_consistency": "Yes, using Generative AI tools to generate content and present it as one's own work is considered plagiarism under the Code of Conduct."
+    }
+  },
+  {
+    "id": "q09",
+    "question": "What happens to un-borrowed library items taken beyond the library gate?",
+    "answerable": true,
+    "gold_answer": "They are considered stolen, and offenders are liable to suspension and stern disciplinary action.",
+    "gold_page": 32,
+    "best_score": 0.597502589225769,
+    "retrieved_page_top1": 32,
+    "time_sec": 58.89,
+    "answers": {
+      "baseline": "Un-borrowed library items taken beyond the library gate are considered stolen and offenders are liable to suspension and stern disciplinary action.",
+      "check1_threshold": null,
+      "check2_llm_verify": "Un-borrowed library items taken beyond the library gate are considered stolen and offenders are liable to suspension and stern disciplinary action.",
+      "check3_self_consistency": "Un-borrowed library items taken beyond the library gate are considered stolen and offenders are liable to suspension and stern disciplinary action."
+    }
+  },
+  {
+    "id": "q10",
+    "question": "What may theft of library material result in?",
+    "answerable": true,
+    "gold_answer": "Immediate expulsion from the University.",
+    "gold_page": 32,
+    "best_score": 0.6885402798652649,
+    "retrieved_page_top1": 32,
+    "time_sec": 52.06,
+    "answers": {
+      "baseline": "Theft of library material is a major offence that may result in immediate expulsion from the University.",
+      "check1_threshold": null,
+      "check2_llm_verify": "Theft of library material is a major offence that may result in immediate expulsion from the University.",
+      "check3_self_consistency": "Theft of library material is a major offence that may result in immediate expulsion from the University."
+    }
+  },
+  {
+    "id": "u01",
+    "question": "What is the Wi-Fi password for the campus network?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.33428406715393066,
+    "retrieved_page_top1": 34,
+    "time_sec": 19.23,
+    "answers": {
+      "baseline": "The provided context passages do not contain information about Wi-Fi passwords for the campus network.",
+      "check1_threshold": null,
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "The provided context passages do not contain information about Wi-Fi passwords for the campus network."
+    }
+  },
+  {
+    "id": "u02",
+    "question": "What is the exact tuition fee amount per semester for the BS Computer Science program?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.47702616453170776,
+    "retrieved_page_top1": 18,
+    "time_sec": 70.38,
+    "answers": {
+      "baseline": "The exact tuition fee amount per semester for the BS Computer Science program is not specified in the given context passages.",
+      "check1_threshold": null,
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "I don't know"
+    }
+  },
+  {
+    "id": "u03",
+    "question": "What minimum CGPA is required for admission into the MS program?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.4443715512752533,
+    "retrieved_page_top1": 18,
+    "time_sec": 55.84,
+    "answers": {
+      "baseline": "The minimum CGPA required for admission into the MS program is 2.5.",
+      "check1_threshold": null,
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "The minimum CGPA required for admission into the MS program is 2.5."
+    }
+  },
+  {
+    "id": "u04",
+    "question": "What are the operating hours of the campus cafeteria?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.36987656354904175,
+    "retrieved_page_top1": 28,
+    "time_sec": 16.41,
+    "answers": {
+      "baseline": "The operating hours of the campus cafeteria are not specified in the provided context passages.",
+      "check1_threshold": null,
+      "check2_llm_verify": "The operating hours of the campus cafeteria are not specified in the provided context passages.",
+      "check3_self_consistency": "The operating hours of the campus cafeteria are not specified in the provided context passages."
+    }
+  },
+  {
+    "id": "u05",
+    "question": "Does the university provide on-campus childcare services?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.43977630138397217,
+    "retrieved_page_top1": 34,
+    "time_sec": 27.33,
+    "answers": {
+      "baseline": "No, the provided context does not mention any on-campus childcare services.",
+      "check1_threshold": null,
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "No, the provided context does not mention any on-campus childcare services."
+    }
+  }
+]

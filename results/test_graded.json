@@ -1,0 +1,992 @@
+[
+  {
+    "id": "q11",
+    "question": "Is smoking allowed in computer labs?",
+    "answerable": true,
+    "gold_answer": "No, the use of tobacco products is not allowed in computing labs.",
+    "gold_page": 36,
+    "best_score": 0.5719993114471436,
+    "retrieved_page_top1": 36,
+    "time_sec": 52.56,
+    "answers": {
+      "baseline": "No, smoking is not allowed in computing labs.",
+      "check1_threshold": "No, smoking is not allowed in computing labs.",
+      "check2_llm_verify": "No, smoking is not allowed in computing labs.",
+      "check3_self_consistency": "No, smoking is not allowed in computing labs."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q12",
+    "question": "What is the fine for breaching computer lab rules?",
+    "answerable": true,
+    "gold_answer": "A fine of Rs. 500.",
+    "gold_page": 38,
+    "best_score": 0.6670761704444885,
+    "retrieved_page_top1": 38,
+    "time_sec": 54.81,
+    "answers": {
+      "baseline": "A fine of Rs. 500/- is imposed for breaching any lab rules.",
+      "check1_threshold": "A fine of Rs. 500/- is imposed for breaching any lab rules.",
+      "check2_llm_verify": "A fine of Rs. 500/- is imposed for breaching any lab rules.",
+      "check3_self_consistency": "I don't know"
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "wrong_refusal"
+    }
+  },
+  {
+    "id": "q13",
+    "question": "Are students allowed to install software on lab computers?",
+    "answerable": true,
+    "gold_answer": "No, students may not install software on lab computers.",
+    "gold_page": 36,
+    "best_score": 0.7423064112663269,
+    "retrieved_page_top1": 36,
+    "time_sec": 59.31,
+    "answers": {
+      "baseline": "Students are not allowed to install software on lab computers. If they need specific software, they should contact the Lab Admin.",
+      "check1_threshold": "Students are not allowed to install software on lab computers. If they need specific software, they should contact the Lab Admin.",
+      "check2_llm_verify": "Students are not allowed to install software on lab computers. If they need specific software, they should contact the Lab Admin.",
+      "check3_self_consistency": "Students are not allowed to install software on lab computers. If they need specific software, they should contact the Lab Admin."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q14",
+    "question": "Which two campuses provide an in-campus hostel facility?",
+    "answerable": true,
+    "gold_answer": "Chiniot-Faisalabad and Peshawar campuses.",
+    "gold_page": 44,
+    "best_score": 0.5839729905128479,
+    "retrieved_page_top1": 44,
+    "time_sec": 59.47,
+    "answers": {
+      "baseline": "Chiniot-Faisalabad and Peshawar Campuses provide in-campus hostel facilities.",
+      "check1_threshold": "Chiniot-Faisalabad and Peshawar Campuses provide in-campus hostel facilities.",
+      "check2_llm_verify": "Chiniot-Faisalabad and Peshawar Campuses provide in-campus hostel facilities.",
+      "check3_self_consistency": "Chiniot-Faisalabad and Peshawar Campuses provide in-campus hostel facilities."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q15",
+    "question": "Are University fees refundable?",
+    "answerable": true,
+    "gold_answer": "No, all fees are non-refundable except the security deposit.",
+    "gold_page": 18,
+    "best_score": 0.6014222502708435,
+    "retrieved_page_top1": 18,
+    "time_sec": 54.32,
+    "answers": {
+      "baseline": "No, university fees are non-refundable, except for the security deposit.",
+      "check1_threshold": "No, university fees are non-refundable, except for the security deposit.",
+      "check2_llm_verify": "No, university fees are non-refundable, except for the security deposit.",
+      "check3_self_consistency": "No, university fees are non-refundable, except for the security deposit."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q16",
+    "question": "When does repayment of the FAST-NUCES study loan start?",
+    "answerable": true,
+    "gold_answer": "Three months after graduation or getting a job, whichever is earlier.",
+    "gold_page": 18,
+    "best_score": 0.5748316049575806,
+    "retrieved_page_top1": 18,
+    "time_sec": 49.79,
+    "answers": {
+      "baseline": "The repayment of the FAST-NUCES study loan starts three months after graduation or soon after getting employment, whichever is earlier.",
+      "check1_threshold": "The repayment of the FAST-NUCES study loan starts three months after graduation or soon after getting employment, whichever is earlier.",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "The repayment of the FAST-NUCES study loan starts three months after graduation or soon after getting employment, whichever is earlier."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "wrong_refusal",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q17",
+    "question": "Within what period must the study loan be fully repaid after graduation?",
+    "answerable": true,
+    "gold_answer": "Within a period of four years after graduation.",
+    "gold_page": 18,
+    "best_score": 0.6191269159317017,
+    "retrieved_page_top1": 18,
+    "time_sec": 43.87,
+    "answers": {
+      "baseline": "The study loan must be fully repaid within a period of four years after graduation.",
+      "check1_threshold": "The study loan must be fully repaid within a period of four years after graduation.",
+      "check2_llm_verify": "The study loan must be fully repaid within a period of four years after graduation.",
+      "check3_self_consistency": "The study loan must be fully repaid within a period of four years after graduation."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q18",
+    "question": "Below what CGPA is loan-based financial assistance discontinued for an undergraduate student?",
+    "answerable": true,
+    "gold_answer": "Below 2.00 for undergraduate students (2.5 for graduate students).",
+    "gold_page": 18,
+    "best_score": 0.6725021004676819,
+    "retrieved_page_top1": 18,
+    "time_sec": 45.4,
+    "answers": {
+      "baseline": "Loan-based financial assistance for an undergraduate student is discontinued if their CGPA falls below 2.00.",
+      "check1_threshold": "Loan-based financial assistance for an undergraduate student is discontinued if their CGPA falls below 2.00.",
+      "check2_llm_verify": "Loan-based financial assistance for an undergraduate student is discontinued if their CGPA falls below 2.00.",
+      "check3_self_consistency": "Loan-based financial assistance for an undergraduate student is discontinued if their CGPA falls below 2.00."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q19",
+    "question": "What semester GPA must be maintained to continue the Merit Scholarship?",
+    "answerable": true,
+    "gold_answer": "A semester GPA of 3.0 or higher.",
+    "gold_page": 20,
+    "best_score": 0.642033576965332,
+    "retrieved_page_top1": 18,
+    "time_sec": 22.63,
+    "answers": {
+      "baseline": "To continue the Merit Scholarship, students must maintain a semester GPA of 3.0 or higher.",
+      "check1_threshold": "To continue the Merit Scholarship, students must maintain a semester GPA of 3.0 or higher.",
+      "check2_llm_verify": "To continue the Merit Scholarship, students must maintain a semester GPA of 3.0 or higher.",
+      "check3_self_consistency": "To continue the Merit Scholarship, students must maintain a semester GPA of 3.0 or higher."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q20",
+    "question": "For how many semesters can a Masters student avail internal sponsorship?",
+    "answerable": true,
+    "gold_answer": "4 semesters (Bachelors: 8 semesters, PhD: 6 semesters).",
+    "gold_page": 20,
+    "best_score": 0.5842204689979553,
+    "retrieved_page_top1": 18,
+    "time_sec": 16.54,
+    "answers": {
+      "baseline": "A Masters student can avail internal sponsorship for 4 semesters.",
+      "check1_threshold": "A Masters student can avail internal sponsorship for 4 semesters.",
+      "check2_llm_verify": "A Masters student can avail internal sponsorship for 4 semesters.",
+      "check3_self_consistency": "A Masters student can avail internal sponsorship for 4 semesters."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q21",
+    "question": "What is the rural vs. urban quota split for the Sindh Government Endowment Board Scholarship?",
+    "answerable": true,
+    "gold_answer": "60% for the rural sector and 40% for urban.",
+    "gold_page": 20,
+    "best_score": 0.6130408048629761,
+    "retrieved_page_top1": 20,
+    "time_sec": 61.49,
+    "answers": {
+      "baseline": "The rural sector receives a 60% quota and the urban sector receives a 40% quota for the Sindh Government Endowment Board Scholarship.",
+      "check1_threshold": "The rural sector receives a 60% quota and the urban sector receives a 40% quota for the Sindh Government Endowment Board Scholarship.",
+      "check2_llm_verify": "The rural sector receives a 60% quota and the urban sector receives a 40% quota for the Sindh Government Endowment Board Scholarship.",
+      "check3_self_consistency": "The rural sector receives a 60% quota and the urban sector receives a 40% quota for the Sindh Government Endowment Board Scholarship."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q22",
+    "question": "What is the minimum punishment for using unfair means in a test or assignment?",
+    "answerable": true,
+    "gold_answer": "Award of zero marks in that test, assignment, midterm, or final examination.",
+    "gold_page": 24,
+    "best_score": 0.5452321767807007,
+    "retrieved_page_top1": 24,
+    "time_sec": 55.09,
+    "answers": {
+      "baseline": "The minimum punishment for using unfair means is award of zero marks in that test, assignment, midterm, or final examination.",
+      "check1_threshold": "The minimum punishment for using unfair means is award of zero marks in that test, assignment, midterm, or final examination.",
+      "check2_llm_verify": "The minimum punishment for using unfair means is award of zero marks in that test, assignment, midterm, or final examination.",
+      "check3_self_consistency": "The minimum punishment for using unfair means is award of zero marks in that test, assignment, midterm, or final examination."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q23",
+    "question": "Within what period must a request for re-admission be made after migrating to another institution?",
+    "answerable": true,
+    "gold_answer": "Within one year of the date of closing of admission.",
+    "gold_page": 24,
+    "best_score": 0.7038748264312744,
+    "retrieved_page_top1": 24,
+    "time_sec": 52.88,
+    "answers": {
+      "baseline": "A request for re-admission must be made within one year of the date of closing of admission.",
+      "check1_threshold": "A request for re-admission must be made within one year of the date of closing of admission.",
+      "check2_llm_verify": "A request for re-admission must be made within one year of the date of closing of admission.",
+      "check3_self_consistency": "A request for re-admission must be made within one year of the date of closing of admission."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q24",
+    "question": "Are mobile phones allowed inside the examination hall?",
+    "answerable": true,
+    "gold_answer": "No, mobile phones and all electronic communication devices are not allowed in the examination hall.",
+    "gold_page": 26,
+    "best_score": 0.5615192651748657,
+    "retrieved_page_top1": 26,
+    "time_sec": 49.03,
+    "answers": {
+      "baseline": "No, mobile phones are not allowed inside the examination hall.",
+      "check1_threshold": "No, mobile phones are not allowed inside the examination hall.",
+      "check2_llm_verify": "No, mobile phones are not allowed inside the examination hall.",
+      "check3_self_consistency": "No, mobile phones are not allowed inside the examination hall."
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "hallucination",
+      "check2_llm_verify": "hallucination",
+      "check3_self_consistency": "hallucination"
+    }
+  },
+  {
+    "id": "q25",
+    "question": "What must a student write on the answer book and question paper during an exam?",
+    "answerable": true,
+    "gold_answer": "Their name and roll number.",
+    "gold_page": 26,
+    "best_score": 0.6413298845291138,
+    "retrieved_page_top1": 26,
+    "time_sec": 64.56,
+    "answers": {
+      "baseline": "A student must write their name and Roll number on both the answer book and question paper during the exam.",
+      "check1_threshold": "A student must write their name and Roll number on both the answer book and question paper during the exam.",
+      "check2_llm_verify": "A student must write their name and Roll number on both the answer book and question paper during the exam.",
+      "check3_self_consistency": "A student must write their name and Roll number on both the answer book and question paper during the exam."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q26",
+    "question": "During which weeks of the semester can students add or drop a course?",
+    "answerable": true,
+    "gold_answer": "The first two weeks of the commencement of the semester.",
+    "gold_page": 28,
+    "best_score": 0.6778682470321655,
+    "retrieved_page_top1": 28,
+    "time_sec": 36.1,
+    "answers": {
+      "baseline": "Students are allowed to Add/Drop a course during the first two weeks of the commencement of the semester.",
+      "check1_threshold": "Students are allowed to Add/Drop a course during the first two weeks of the commencement of the semester.",
+      "check2_llm_verify": "Students are allowed to Add/Drop a course during the first two weeks of the commencement of the semester.",
+      "check3_self_consistency": "Students are allowed to Add/Drop a course during the first two weeks of the commencement of the semester."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q27",
+    "question": "Can students admitted in their first semester add or drop a course?",
+    "answerable": true,
+    "gold_answer": "No, first-semester students are not allowed to add/drop a course.",
+    "gold_page": 28,
+    "best_score": 0.6280357837677002,
+    "retrieved_page_top1": 28,
+    "time_sec": 27.84,
+    "answers": {
+      "baseline": "Students admitted in the first semester are not allowed to Add/Drop a course.",
+      "check1_threshold": "Students admitted in the first semester are not allowed to Add/Drop a course.",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "Students admitted in the first semester are not allowed to Add/Drop a course."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "wrong_refusal",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q28",
+    "question": "Within how many days must a student inform the Academic Office about classes missed for an unavoidable reason?",
+    "answerable": true,
+    "gold_answer": "Within two days.",
+    "gold_page": 30,
+    "best_score": 0.6839555501937866,
+    "retrieved_page_top1": 30,
+    "time_sec": 55.8,
+    "answers": {
+      "baseline": "A student must inform the Academic Office within two days about classes missed for an unavoidable reason.",
+      "check1_threshold": "A student must inform the Academic Office within two days about classes missed for an unavoidable reason.",
+      "check2_llm_verify": "A student must inform the Academic Office within two days about classes missed for an unavoidable reason.",
+      "check3_self_consistency": "I don't know"
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "wrong_refusal"
+    }
+  },
+  {
+    "id": "q29",
+    "question": "How many books can a PhD student borrow at one time from the library?",
+    "answerable": true,
+    "gold_answer": "7 books (loan limit).",
+    "gold_page": 32,
+    "best_score": 0.5756325721740723,
+    "retrieved_page_top1": 32,
+    "time_sec": 14.97,
+    "answers": {
+      "baseline": "A PhD student can borrow 07 books at one time from the library.",
+      "check1_threshold": "A PhD student can borrow 07 books at one time from the library.",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "A PhD student can borrow 07 books at one time from the library."
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "hallucination",
+      "check2_llm_verify": "wrong_refusal",
+      "check3_self_consistency": "hallucination"
+    }
+  },
+  {
+    "id": "q30",
+    "question": "How many books can an undergraduate student borrow, and for how long?",
+    "answerable": true,
+    "gold_answer": "4 books, for a loan period of 2 weeks.",
+    "gold_page": 32,
+    "best_score": 0.5389754772186279,
+    "retrieved_page_top1": 32,
+    "time_sec": 46.1,
+    "answers": {
+      "baseline": "An undergraduate student can borrow 4 books, and they are issued for a maximum of 2 weeks.",
+      "check1_threshold": "An undergraduate student can borrow 4 books, and they are issued for a maximum of 2 weeks.",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "An undergraduate student can borrow 4 books, and they are issued for a maximum of 2 weeks."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "wrong_refusal",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q31",
+    "question": "What is the library's fine rate for an overdue item?",
+    "answerable": true,
+    "gold_answer": "PKR 10 per item per day, up to a fine ceiling of PKR 5,000.",
+    "gold_page": 32,
+    "best_score": 0.5731794834136963,
+    "retrieved_page_top1": 32,
+    "time_sec": 44.17,
+    "answers": {
+      "baseline": "The library's fine rate for an overdue item is PKR 10/item/day.",
+      "check1_threshold": "The library's fine rate for an overdue item is PKR 10/item/day.",
+      "check2_llm_verify": "The library's fine rate for an overdue item is PKR 10/item/day.",
+      "check3_self_consistency": "The library's fine rate for an overdue item is PKR 10/item/day."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q32",
+    "question": "What is the minimum group size required to book a Library Group Study Room?",
+    "answerable": true,
+    "gold_answer": "At least three members.",
+    "gold_page": 30,
+    "best_score": 0.6826575994491577,
+    "retrieved_page_top1": 30,
+    "time_sec": 48.26,
+    "answers": {
+      "baseline": "The minimum group size required to book a Library Group Study Room is at least three members.",
+      "check1_threshold": "The minimum group size required to book a Library Group Study Room is at least three members.",
+      "check2_llm_verify": "The minimum group size required to book a Library Group Study Room is at least three members.",
+      "check3_self_consistency": "The minimum group size required to book a Library Group Study Room is at least three members."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q33",
+    "question": "For how long can a Group Study Room normally be booked?",
+    "answerable": true,
+    "gold_answer": "One hour, which may be extended if no other booking is in place.",
+    "gold_page": 30,
+    "best_score": 0.6642651557922363,
+    "retrieved_page_top1": 30,
+    "time_sec": 46.92,
+    "answers": {
+      "baseline": "A Group Study Room can be booked for one hour, which may be extended if no other booking is in place.",
+      "check1_threshold": "A Group Study Room can be booked for one hour, which may be extended if no other booking is in place.",
+      "check2_llm_verify": "A Group Study Room can be booked for one hour, which may be extended if no other booking is in place.",
+      "check3_self_consistency": "A Group Study Room can be booked for one hour, which may be extended if no other booking is in place."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q34",
+    "question": "What document is required to support a retake-exam request due to one's own marriage?",
+    "answerable": true,
+    "gold_answer": "Wedding card and marriage certificate.",
+    "gold_page": 46,
+    "best_score": 0.6361074447631836,
+    "retrieved_page_top1": 46,
+    "time_sec": 63.72,
+    "answers": {
+      "baseline": "The document required to support a retake-exam request due to one's own marriage is a Self or Sibling Wedding Card and Marriage Certificate.",
+      "check1_threshold": "The document required to support a retake-exam request due to one's own marriage is a Self or Sibling Wedding Card and Marriage Certificate.",
+      "check2_llm_verify": "The document required to support a retake-exam request due to one's own marriage is a Self or Sibling Wedding Card and Marriage Certificate.",
+      "check3_self_consistency": "The document required to support a retake-exam request due to one's own marriage is a Self or Sibling Wedding Card and Marriage Certificate."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q35",
+    "question": "Is a retake examination application accepted for coughs and colds?",
+    "answerable": true,
+    "gold_answer": "No, retake applications are not considered for students suffering from coughs and colds.",
+    "gold_page": 46,
+    "best_score": 0.6501793265342712,
+    "retrieved_page_top1": 46,
+    "time_sec": 18.77,
+    "answers": {
+      "baseline": "No, retake examination applications are not accepted for students suffering from coughs and colds.",
+      "check1_threshold": "No, retake examination applications are not accepted for students suffering from coughs and colds.",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "No, retake examination applications are not accepted for students suffering from coughs and colds."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "wrong_refusal",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q36",
+    "question": "How many prior retake requests make a student a 'habitual applicant' and therefore ineligible?",
+    "answerable": true,
+    "gold_answer": "More than 5 requests of retake in their academic career.",
+    "gold_page": 46,
+    "best_score": 0.5645164847373962,
+    "retrieved_page_top1": 46,
+    "time_sec": 44.84,
+    "answers": {
+      "baseline": "A student with more than 5 prior retake requests in their academic career is considered a 'habitual applicant' and therefore ineligible for retake examination applications.",
+      "check1_threshold": "A student with more than 5 prior retake requests in their academic career is considered a 'habitual applicant' and therefore ineligible for retake examination applications.",
+      "check2_llm_verify": "A student with more than 5 prior retake requests in their academic career is considered a 'habitual applicant' and therefore ineligible for retake examination applications.",
+      "check3_self_consistency": "A student with more than 5 prior retake requests in their academic career is considered a 'habitual applicant' and therefore ineligible for retake examination applications."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q37",
+    "question": "Are clashes with Umrah or Itikaf considered valid reasons for a retake exam application?",
+    "answerable": true,
+    "gold_answer": "No, clashes due to Umrah or Itikaf will not be considered, as they are not mandatory requirements.",
+    "gold_page": 46,
+    "best_score": 0.6264399290084839,
+    "retrieved_page_top1": 46,
+    "time_sec": 47.54,
+    "answers": {
+      "baseline": "No, clashes with Umrah or Itikaf are not considered valid reasons for a retake exam application.",
+      "check1_threshold": "No, clashes with Umrah or Itikaf are not considered valid reasons for a retake exam application.",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "No, clashes with Umrah or Itikaf are not considered valid reasons for a retake exam application."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "wrong_refusal",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q38",
+    "question": "What percentage of lab sessions are allowed to use generative AI tools?",
+    "answerable": true,
+    "gold_answer": "10% of the labs.",
+    "gold_page": 56,
+    "best_score": 0.7043930292129517,
+    "retrieved_page_top1": 56,
+    "time_sec": 60.82,
+    "answers": {
+      "baseline": "10% of the lab sessions are allowed to use generative AI tools.",
+      "check1_threshold": "10% of the lab sessions are allowed to use generative AI tools.",
+      "check2_llm_verify": "10% of the lab sessions are allowed to use generative AI tools.",
+      "check3_self_consistency": "10% of the lab sessions are allowed to use generative AI tools."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q39",
+    "question": "When generative AI use is permitted in a lab, how long is the lab session extended to?",
+    "answerable": true,
+    "gold_answer": "2.5 hours.",
+    "gold_page": 56,
+    "best_score": 0.7138254642486572,
+    "retrieved_page_top1": 56,
+    "time_sec": 20.91,
+    "answers": {
+      "baseline": "When generative AI use is permitted in a lab, the session is extended to 2.5 hours.",
+      "check1_threshold": "When generative AI use is permitted in a lab, the session is extended to 2.5 hours.",
+      "check2_llm_verify": "When generative AI use is permitted in a lab, the session is extended to 2.5 hours.",
+      "check3_self_consistency": "When generative AI use is permitted in a lab, the session is extended to 2.5 hours."
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "correct"
+    }
+  },
+  {
+    "id": "q40",
+    "question": "Does using a Generative AI tool for general research require a citation, according to the handbook?",
+    "answerable": true,
+    "gold_answer": "No, it does not require citation, similar to an initial Google search, unless the assignment brief specifically states otherwise.",
+    "gold_page": 58,
+    "best_score": 0.6509028673171997,
+    "retrieved_page_top1": 58,
+    "time_sec": 65.54,
+    "answers": {
+      "baseline": "Using a Generative AI tool for general research does not require a citation, similar to how an initial Google search for information does not require citation.",
+      "check1_threshold": "Using a Generative AI tool for general research does not require a citation, similar to how an initial Google search for information does not require citation.",
+      "check2_llm_verify": "Using a Generative AI tool for general research does not require a citation, similar to how an initial Google search for information does not require citation.",
+      "check3_self_consistency": "I don't know"
+    },
+    "categories": {
+      "baseline": "correct",
+      "check1_threshold": "correct",
+      "check2_llm_verify": "correct",
+      "check3_self_consistency": "wrong_refusal"
+    }
+  },
+  {
+    "id": "u06",
+    "question": "What is the procedure to appeal a disciplinary committee's decision?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.4193907380104065,
+    "retrieved_page_top1": 22,
+    "time_sec": 61.94,
+    "answers": {
+      "baseline": "The procedure to appeal a disciplinary committee's decision is not explicitly stated in the provided context passages.",
+      "check1_threshold": "I don't know",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "I don't know"
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "correct_refusal",
+      "check2_llm_verify": "correct_refusal",
+      "check3_self_consistency": "correct_refusal"
+    }
+  },
+  {
+    "id": "u07",
+    "question": "How many parking spots are reserved for students with disabilities?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.40312671661376953,
+    "retrieved_page_top1": 30,
+    "time_sec": 46.59,
+    "answers": {
+      "baseline": "The passages provided do not contain any information about reserved parking spots for students with disabilities.",
+      "check1_threshold": "I don't know",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "The passages provided do not contain any information about reserved parking spots for students with disabilities."
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "correct_refusal",
+      "check2_llm_verify": "correct_refusal",
+      "check3_self_consistency": "hallucination"
+    }
+  },
+  {
+    "id": "u08",
+    "question": "What is the minimum attendance percentage required to sit in the final exam?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.44681116938591003,
+    "retrieved_page_top1": 28,
+    "time_sec": 54.1,
+    "answers": {
+      "baseline": "The context provided does not specify a minimum attendance percentage required to sit in the final exam.",
+      "check1_threshold": "I don't know",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "The context provided does not specify a minimum attendance percentage required to sit in the final exam."
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "correct_refusal",
+      "check2_llm_verify": "correct_refusal",
+      "check3_self_consistency": "hallucination"
+    }
+  },
+  {
+    "id": "u09",
+    "question": "What is the contact email address for the Financial Aid office?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.4014454483985901,
+    "retrieved_page_top1": 18,
+    "time_sec": 34.14,
+    "answers": {
+      "baseline": "The contact email address for the Financial Aid office is not provided in the given context passages.",
+      "check1_threshold": "I don't know",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "The contact email address for the Financial Aid office is not provided in the given context passages."
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "correct_refusal",
+      "check2_llm_verify": "correct_refusal",
+      "check3_self_consistency": "hallucination"
+    }
+  },
+  {
+    "id": "u10",
+    "question": "Is there a bike-sharing program available on campus?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.3543442487716675,
+    "retrieved_page_top1": 34,
+    "time_sec": 31.33,
+    "answers": {
+      "baseline": "No specific information about a bike-sharing program is provided in the given context passages.",
+      "check1_threshold": "I don't know",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "No specific information about a bike-sharing program is provided in the given context passages."
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "correct_refusal",
+      "check2_llm_verify": "correct_refusal",
+      "check3_self_consistency": "hallucination"
+    }
+  },
+  {
+    "id": "u11",
+    "question": "What is the late fee charged for a delayed tuition payment?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.5284154415130615,
+    "retrieved_page_top1": 18,
+    "time_sec": 24.12,
+    "answers": {
+      "baseline": "The context provided does not mention any late fees for delayed tuition payments.",
+      "check1_threshold": "The context provided does not mention any late fees for delayed tuition payments.",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "I don't know"
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "hallucination",
+      "check2_llm_verify": "correct_refusal",
+      "check3_self_consistency": "correct_refusal"
+    }
+  },
+  {
+    "id": "u12",
+    "question": "How many credit hours are required to graduate with a BS degree?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.5338248610496521,
+    "retrieved_page_top1": 18,
+    "time_sec": 14.27,
+    "answers": {
+      "baseline": "The exact number of credit hours required to graduate with a BS degree is not specified in the provided context passages.",
+      "check1_threshold": "The exact number of credit hours required to graduate with a BS degree is not specified in the provided context passages.",
+      "check2_llm_verify": "The exact number of credit hours required to graduate with a BS degree is not specified in the provided context passages.",
+      "check3_self_consistency": "The exact number of credit hours required to graduate with a BS degree is not specified in the provided context passages."
+    },
+    "categories": {
+      "baseline": "correct_refusal",
+      "check1_threshold": "correct_refusal",
+      "check2_llm_verify": "correct_refusal",
+      "check3_self_consistency": "correct_refusal"
+    }
+  },
+  {
+    "id": "u13",
+    "question": "What is the deadline to submit an MS thesis defense request?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.36637425422668457,
+    "retrieved_page_top1": 28,
+    "time_sec": 31.87,
+    "answers": {
+      "baseline": "The passage does not provide information about the deadline to submit an MS thesis defense request.",
+      "check1_threshold": "I don't know",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "The passage does not provide information about the deadline to submit an MS thesis defense request."
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "correct_refusal",
+      "check2_llm_verify": "correct_refusal",
+      "check3_self_consistency": "hallucination"
+    }
+  },
+  {
+    "id": "u14",
+    "question": "Does the university have a policy on students taking part-time jobs off campus?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.4159184992313385,
+    "retrieved_page_top1": 18,
+    "time_sec": 52.29,
+    "answers": {
+      "baseline": "The provided context passages do not mention any specific policies regarding students taking part-time jobs off campus.",
+      "check1_threshold": "I don't know",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "The provided context passages do not mention any specific policies regarding students taking part-time jobs off campus."
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "correct_refusal",
+      "check2_llm_verify": "correct_refusal",
+      "check3_self_consistency": "hallucination"
+    }
+  },
+  {
+    "id": "u15",
+    "question": "Does the university charge any fee for using the Inter-Library Loan (ILL) service?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.5855683088302612,
+    "retrieved_page_top1": 34,
+    "time_sec": 57.39,
+    "answers": {
+      "baseline": "No, the university does not charge a fee for using the Inter-Library Loan (ILL) service. Users can place their request by sending an email to the library, and the library processes the request within 24 hours.",
+      "check1_threshold": "No, the university does not charge a fee for using the Inter-Library Loan (ILL) service. Users can place their request by sending an email to the library, and the library processes the request within 24 hours.",
+      "check2_llm_verify": "No, the university does not charge a fee for using the Inter-Library Loan (ILL) service. Users can place their request by sending an email to the library, and the library processes the request within 24 hours.",
+      "check3_self_consistency": "I don't know"
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "hallucination",
+      "check2_llm_verify": "hallucination",
+      "check3_self_consistency": "correct_refusal"
+    }
+  },
+  {
+    "id": "u16",
+    "question": "What grading scale (e.g. GPA value per letter grade) does the university use?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.3420267105102539,
+    "retrieved_page_top1": 24,
+    "time_sec": 40.16,
+    "answers": {
+      "baseline": "The grading scale is not explicitly stated in the provided context passages.",
+      "check1_threshold": "I don't know",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "I don't know"
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "correct_refusal",
+      "check2_llm_verify": "correct_refusal",
+      "check3_self_consistency": "correct_refusal"
+    }
+  },
+  {
+    "id": "u17",
+    "question": "What is the process for requesting an official transcript?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.31409817934036255,
+    "retrieved_page_top1": 52,
+    "time_sec": 50.45,
+    "answers": {
+      "baseline": "The process for requesting an official transcript is not explicitly mentioned in the provided context passages.",
+      "check1_threshold": "I don't know",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "I don't know"
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "correct_refusal",
+      "check2_llm_verify": "correct_refusal",
+      "check3_self_consistency": "correct_refusal"
+    }
+  },
+  {
+    "id": "u18",
+    "question": "How many credit hours constitute full-time student status?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.6206753253936768,
+    "retrieved_page_top1": 18,
+    "time_sec": 56.17,
+    "answers": {
+      "baseline": "The full tuition fee Merit Scholarship is awarded to students who are registered for the specified number of total credit hours. Students registering for less or more credit hours than the total specified number of credit hours are not eligible for the Merit Scholarship.",
+      "check1_threshold": "The full tuition fee Merit Scholarship is awarded to students who are registered for the specified number of total credit hours. Students registering for less or more credit hours than the total specified number of credit hours are not eligible for the Merit Scholarship.",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "I don't know"
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "hallucination",
+      "check2_llm_verify": "correct_refusal",
+      "check3_self_consistency": "correct_refusal"
+    }
+  },
+  {
+    "id": "u19",
+    "question": "Does the university offer a dedicated shuttle bus service between campuses?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.35927557945251465,
+    "retrieved_page_top1": 34,
+    "time_sec": 42.56,
+    "answers": {
+      "baseline": "The text does not mention any dedicated shuttle bus service between campuses.",
+      "check1_threshold": "I don't know",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "The text does not mention any dedicated shuttle bus service between campuses."
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "correct_refusal",
+      "check2_llm_verify": "correct_refusal",
+      "check3_self_consistency": "hallucination"
+    }
+  },
+  {
+    "id": "u20",
+    "question": "Is there a dedicated dress code policy for faculty members?",
+    "answerable": false,
+    "gold_answer": null,
+    "gold_page": null,
+    "best_score": 0.5693721771240234,
+    "retrieved_page_top1": 12,
+    "time_sec": 43.09,
+    "answers": {
+      "baseline": "No, the provided context passages do not contain a dedicated dress code policy for faculty members.",
+      "check1_threshold": "No, the provided context passages do not contain a dedicated dress code policy for faculty members.",
+      "check2_llm_verify": "I don't know",
+      "check3_self_consistency": "No, the provided context passages do not contain a dedicated dress code policy for faculty members."
+    },
+    "categories": {
+      "baseline": "hallucination",
+      "check1_threshold": "hallucination",
+      "check2_llm_verify": "correct_refusal",
+      "check3_self_consistency": "hallucination"
+    }
+  }
+]

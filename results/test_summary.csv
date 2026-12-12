@@ -1,0 +1,5 @@
+version,correct,hallucination,wrong_refusal,correct_refusal
+baseline,28,16,0,1
+check1_threshold,28,6,0,11
+check2_llm_verify,23,2,6,14
+check3_self_consistency,25,10,3,7
