@@ -15,3 +15,6 @@ results/*.partial.jsonl
 
 # paper build scratch
 paper/unpacked/
+
+# paper folder not published in this repo
+/paper/
